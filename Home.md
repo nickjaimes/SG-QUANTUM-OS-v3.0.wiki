@@ -9,7 +9,7 @@ Run Anywhere. Think Everywhere. Protect Always.
 
 SG QUANTUM OS v3.0 is a fusion-intelligence operating system integrating:
    •   ⚛️ AFA (Atomic Fusion Algorithm) — Creation of intelligence
-   •   🌊 BoA (Booster of Algorithms) — Amplification and optimization
+   •   🌊 BoA (Booster Fusion Algorithm) — Amplification and optimization
    •   🛡️ TRINITY Core — Maintenance, ethics, and security
    •   🦅 EAGLE EYE — Global awareness and perception
    •   🌏 Five Elemental Framework (5EF) — Fire, Water, Wind, Earth, Ether balance
@@ -68,7 +68,7 @@ Element
 AFA (Atomic Fusion Algorithm)
 Creates intelligence by fusing data and models
 🔥 Fire
-BoA (Booster of Algorithms)
+BoA (Booster Fusion Algorithm)
 Amplifies accuracy and efficiency
 🌊 Water
 
